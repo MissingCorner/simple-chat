@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* basic reset to ensure full height layout */
+html, body, #root {
+  height: 100%;
+}
